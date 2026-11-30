@@ -1,0 +1,9 @@
+# Despliegue en Render.com (plan gratuito sirve para probar; para jugar sin esperas usa un plan que no se duerma)
+services:
+  - type: web
+    name: money-masquerade
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: node server.js
+    healthCheckPath: /health
